@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pashto AI • Pashto &amp; Dari language resources</title>
+<meta name="description" content="Search and compare Pashto and Dari datasets, AI models and research papers. Explore Afghan language technology and learn how to compare scripts.">
+<meta name="theme-color" content="#111731"><link rel="icon" href="symbol.svg"><link rel="stylesheet" href="style.css">
+<script defer src="content.js"></script><script defer src="app.js"></script>
+</head><body>
+<div id="top"><header class="wrap">
+<a class="brand" href="#top"><img src="symbol.svg" width="39" height="39" alt="">Pashto AI</a>
+<nav><a href="#catalog" data-i="catalog"></a><a href="#lab" data-i="lab"></a><a href="#learn" data-i="learn"></a><a href="#about" data-i="about"></a></nav>
+<div class="flex" dir="ltr"><select id="lang" aria-label="Language / ژبه / زبان"><option value="en">English</option><option value="ps">پښتو</option><option value="fa">دری</option></select><button id="theme">☼</button></div>
+</header>
+<div class="wrap hero"><span class="kicker" data-i="intro"></span>
+<h1 data-i="hero">Language resources<br>for Pashto &amp; Dari</h1>
+<form id="find" role="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" dir="auto" maxlength="100"><button data-i="search"></button></form>
+<div class="quick flex"><span data-i="try"></span><button data-task="speech" data-i="speech"></button><button data-task="ocr" data-i="ocr"></button><button data-task="translation" data-i="translation"></button></div></div></div>
+<noscript>Enable JavaScript to filter, compare, and switch languages. <a href="resources.csv">Download the catalog</a>.</noscript>
+<main><section class="wrap" id="catalog">
+<div class="between"><h2 data-i="library"></h2><button class="lined" id="suggest" data-i="contribute"></button></div>
+<div class="tabs"><button id="home" data-i="selection"></button><button id="extra" data-i="extra"></button><button id="saved" data-i="saved"></button></div>
+<div class="grid"><aside><div class="between"><strong data-i="filters"></strong><button id="reset" data-i="reset"></button></div>
+<div id="filters"></div><p class="minor" data-i="notice"></p></aside>
+<div class="list"><div id="info" hidden><p data-i="credit"></p><a href="https://musawer1214.github.io/pashto-language-resources/">Pashto Language Resources ↗</a> · <a href="https://heelalabs.github.io/">Heela Labs ↗</a></div>
+<div class="between line"><strong id="count" role="status"></strong><div class="flex"><select id="order"><option value="featured" data-i="featured"></option><option value="az" data-i="az"></option></select>
+<button id="download">↓ CSV</button><button id="json">↓ JSON</button></div></div>
+<div id="results"></div><button class="lined" data-i="more" id="more"></button></div></div>
+<div id="bar" hidden><span id="picked"></span> <button id="vs" data-i="compare"></button> <button id="clear">×</button></div>
+<dialog id="table"><div class="between"><h3 data-i="compare"></h3><button id="close">×</button></div><div id="matrix"></div></dialog>
+</section>
+<section id="lab"><div class="wrap"><span class="kicker" data-i="independent"></span><h2 data-i="research"></h2><div class="themes"><article><b>01</b><h3 data-i="theme1"></h3><p data-i="q1"></p><button data-task="text" data-i="view"></button></article><article><b>02</b><h3 data-i="theme2"></h3><p data-i="q2"></p><button data-task="speech" data-i="view"></button></article><article><b>03</b><h3 data-i="theme3"></h3><p data-i="q3"></p><button data-task="translation" data-i="view"></button></article></div></div></section>
+<section id="learn" class="wrap duo"><div><h2 data-i="lesson"></h2><p data-i="tutorial"></p><small data-i="private"></small></div>
+<div class="pad"><label>A <input id="one" dir="auto" maxlength="40" value="کابل"></label><code id="a"></code>
+<label>B <input id="two" dir="auto" maxlength="40" value="كابل"></label><code id="b"></code>
+<label><input type="checkbox" id="norm"> <span data-i="norm"></span></label><output id="answer" role="status"></output></div></section>
+<section id="about" class="wrap duo"><div><h2 data-i="about"></h2><p data-i="mission"></p><p data-i="how"></p><a href="https://github.com/fidamuhammadkhan/pashto-ai/issues/new" data-i="contribute"></a></div><div><h3 data-i="stats"></h3><div id="chart"></div><small data-i="version"></small></div></section>
+</main><footer class="wrap between"><strong>Pashto AI</strong><div class="flex"><a href="resources.json">JSON</a><a href="resources.csv">CSV</a><a href="https://github.com/fidamuhammadkhan/pashto-ai">GitHub ↗</a><a href="#top" data-i="back"></a></div></footer>
+</body></html>

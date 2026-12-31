@@ -1,0 +1,272 @@
+[
+  {
+    "id": "a1",
+    "title": "FLORES-200",
+    "creator": "Meta AI",
+    "language": "both",
+    "type": "benchmark",
+    "task": "translation",
+    "license": "CC BY-SA 4.0",
+    "url": "https://huggingface.co/datasets/facebook/flores",
+    "notes": [
+      "Compare translations of the same sentences in Southern Pashto (pbt_Arab) and Dari (prs_Arab).",
+      "د یوه متن ژباړې په سوېلي پښتو او دري کې پرتله کړئ.",
+      "ترجمهٔ جمله‌های یکسان را به پشتوی جنوبی و دری مقایسه کنید."
+    ]
+  },
+  {
+    "id": "a2",
+    "title": "Whisper Base · Pashto",
+    "creator": "ihanif",
+    "language": "ps",
+    "type": "model",
+    "task": "speech",
+    "license": "Apache-2.0",
+    "url": "https://huggingface.co/ihanif/whisper-base-pashto",
+    "notes": [
+      "Transcribe Pashto recordings with a fine-tuned Whisper model. Test it on your own dialect before choosing it.",
+      "د پښتو غږ په لیکلي متن واړوئ. لومړی یې په خپله لهجه وازمویئ.",
+      "گفتار پشتو را به متن تبدیل کنید. نخست مدل را با گویش خود بیازمایید."
+    ]
+  },
+  {
+    "id": "a3",
+    "title": "Sawda-Bench",
+    "creator": "munikzad",
+    "language": "fa",
+    "type": "benchmark",
+    "task": "translation",
+    "license": "CC BY 4.0",
+    "url": "https://huggingface.co/datasets/munikzad/sawda-bench",
+    "notes": [
+      "Explore how politeness and intent change in 60 fictional trade exchanges between Dari and English.",
+      "د سوداګرۍ په ۶۰ فرضي خبرو کې د دري او انګلیسي ترمنځ د ادب او موخې بدلون وڅېړئ.",
+      "بررسی کنید که در ترجمهٔ ۶۰ گفت‌وگوی فرضی تجارتی میان دری و انگلیسی، ادب و منظور گوینده چطور تغییر می‌کند."
+    ]
+  },
+  {
+    "id": "a4",
+    "title": "PashtoOCR",
+    "creator": "Zirak AI",
+    "language": "ps",
+    "type": "dataset",
+    "task": "ocr",
+    "license": "MIT",
+    "url": "https://huggingface.co/datasets/zirak-ai/PashtoOCR",
+    "notes": [
+      "Explore examples for reading Pashto text from images and evaluating character recognition.",
+      "له انځورونو څخه د پښتو متن د لوستلو او د تورو د پېژندنې بېلګې وګورئ.",
+      "نمونه‌های خواندن متن پشتو از تصویر و تشخیص حروف را بررسی کنید."
+    ]
+  },
+  {
+    "id": "a5",
+    "title": "FLEURS",
+    "creator": "Google",
+    "language": "ps",
+    "type": "dataset",
+    "task": "speech",
+    "license": "CC BY 4.0",
+    "url": "https://huggingface.co/datasets/google/fleurs",
+    "notes": [
+      "Use the ps_af subset to evaluate speech recognition on read Pashto. Results may differ on spontaneous speech.",
+      "د لوستل شوې پښتو وینا د پېژندنې لپاره د ps_af برخه وکاروئ. د عادي خبرو پایلې توپیر لرلی شي.",
+      "بخش ps_af را برای سنجش بازشناسی گفتار خوانده‌شدهٔ پشتو به کار ببرید. نتیجه در گفتار روزمره فرق می‌کند."
+    ]
+  },
+  {
+    "id": "a6",
+    "title": "Persian Dialects Pretraining",
+    "creator": "APARSIN",
+    "language": "both",
+    "type": "dataset",
+    "task": "text",
+    "license": "CC BY-NC 4.0",
+    "url": "https://huggingface.co/datasets/APARSIN/persian-dialects-pretraining",
+    "notes": [
+      "A multilingual collection with separate Dari and Pashto material for noncommercial language modeling.",
+      "د غیرسوداګریزو ژبنیو ماډلونو لپاره د دري او پښتو د متنونو ټولګه.",
+      "مجموعه‌ای چندزبانه با متن‌های جداگانهٔ دری و پشتو برای آموزش غیرتجارتی مدل‌های زبانی."
+    ]
+  },
+  {
+    "id": "a7",
+    "title": "Pashto Sikaram",
+    "creator": "Universal Dependencies",
+    "language": "ps",
+    "type": "dataset",
+    "task": "grammar",
+    "license": "CC BY-SA 4.0",
+    "url": "https://universaldependencies.org/treebanks/ps_sikaram/index.html",
+    "notes": [
+      "Study how words relate in manually annotated Pashto sentences, including lemmas and parts of speech.",
+      "په نښه شویو پښتو جملو کې د کلمو اړیکې، اصلي بڼې او ګرامري ډولونه وڅېړئ.",
+      "رابطهٔ واژه‌ها، صورت اصلی و نقش دستوری آن‌ها را در جمله‌های نشانه‌گذاری‌شدهٔ پشتو بررسی کنید."
+    ]
+  },
+  {
+    "id": "a8",
+    "title": "NLLB-200 · Distilled 600M",
+    "creator": "Meta AI",
+    "language": "both",
+    "type": "model",
+    "task": "translation",
+    "license": "CC BY-NC 4.0",
+    "url": "https://huggingface.co/facebook/nllb-200-distilled-600M",
+    "notes": [
+      "Research model for sentence translation. Use prs_Arab for Dari and pbt_Arab for Southern Pashto.",
+      "د جملو د ژباړې څېړنیز ماډل. د دري لپاره prs_Arab او د سوېلي پښتو لپاره pbt_Arab وکاروئ.",
+      "مدل پژوهشی برای ترجمهٔ جمله‌ها. برای دری prs_Arab و برای پشتوی جنوبی pbt_Arab را انتخاب کنید."
+    ]
+  },
+  {
+    "id": "a9",
+    "title": "Belebele",
+    "creator": "Meta AI",
+    "language": "ps",
+    "type": "benchmark",
+    "task": "reading",
+    "license": "CC BY-SA 4.0",
+    "url": "https://huggingface.co/datasets/facebook/belebele",
+    "notes": [
+      "Test reading comprehension with multiple-choice questions in Southern Pashto. Training materials have separate terms.",
+      "په سوېلي پښتو کې د څو انتخابي پوښتنو په وسیله د لوست درک وازمویئ. روزنیز مواد جلا شرطونه لري.",
+      "درک مطلب را با پرسش‌های چندگزینه‌ای به پشتوی جنوبی بسنجید. مواد آموزشی شرایط جداگانه دارند."
+    ]
+  },
+  {
+    "id": "a10",
+    "title": "Pashto Wikipedia Corpus",
+    "creator": "ihanif",
+    "language": "ps",
+    "type": "dataset",
+    "task": "text",
+    "license": "CC BY-SA 4.0",
+    "url": "https://huggingface.co/datasets/ihanif/pashto-wikipedia-corpus",
+    "notes": [
+      "Study spelling and vocabulary in encyclopedic writing. Keep document boundaries when splitting the data.",
+      "په پوهنغونډ کې املا او وییونه وڅېړئ. د معلوماتو د وېش پر مهال هره مقاله یوځای وساتئ.",
+      "املا و واژگان دانشنامه را بررسی کنید. هنگام تقسیم داده‌ها، هر مقاله را یکجا نگه دارید."
+    ]
+  },
+  {
+    "id": "a11",
+    "title": "Pashto BERT · v1",
+    "creator": "ijazulhaq",
+    "language": "ps",
+    "type": "model",
+    "task": "text",
+    "license": "MIT",
+    "url": "https://huggingface.co/ijazulhaq/bert-base-pashto-v1",
+    "notes": [
+      "A Pashto encoder for experiments with masked words and downstream text classification.",
+      "د پټو کلمو د اټکل او د متن د ډلبندۍ لپاره پښتو ماډل.",
+      "مدل پشتو برای آزمایش پیش‌بینی واژه‌های پوشیده و دسته‌بندی متن."
+    ]
+  },
+  {
+    "id": "a12",
+    "title": "English–Pashto Sentences",
+    "creator": "adnankhan769",
+    "language": "ps",
+    "type": "dataset",
+    "task": "translation",
+    "license": "CC BY-SA 4.0",
+    "url": "https://huggingface.co/datasets/adnankhan769/english_to_pashto_sentences_dataset",
+    "notes": [
+      "Inspect sentence pairs before using them to train or evaluate a translation system.",
+      "د ژباړې د سیستم تر روزنې یا ارزونې مخکې د جملو جوړې وګورئ.",
+      "پیش از آموزش یا سنجش سیستم ترجمه، جفت‌جمله‌ها را بررسی کنید."
+    ]
+  },
+  {
+    "id": "a13",
+    "title": "Wav2Vec2 XLS-R · Pashto",
+    "creator": "ihanif",
+    "language": "ps",
+    "type": "model",
+    "task": "speech",
+    "license": "Apache-2.0",
+    "url": "https://huggingface.co/ihanif/wav2vec2-xls-r-300m-pashto",
+    "notes": [
+      "An alternative speech recognizer for comparison with Whisper on the same held-out recordings.",
+      "د وینا پېژندنې بل ماډل چې له وېسپر سره یې په یو شان ازمایښتي غږونو پرتله کولی شئ.",
+      "مدل دیگر بازشناسی گفتار که می‌توانید آن را با ویسپر روی صداهای آزمایشی یکسان مقایسه کنید."
+    ]
+  },
+  {
+    "id": "a14",
+    "title": "No Language Left Behind",
+    "creator": "NLLB Team · 2022",
+    "language": "both",
+    "type": "paper",
+    "task": "translation",
+    "license": "",
+    "url": "https://arxiv.org/abs/2207.04672",
+    "notes": [
+      "Read how the team selected training data and evaluated machine translation across 200 languages.",
+      "وګورئ چې ډلې د ۲۰۰ ژبو لپاره روزنیز معلومات څنګه غوره او ژباړه څنګه وارزوله.",
+      "بخوانید که گروه چگونه داده‌های آموزشی را گزینش کرد و ترجمه را در ۲۰۰ زبان سنجید."
+    ]
+  },
+  {
+    "id": "a15",
+    "title": "FLEURS · Few-shot Learning Evaluation",
+    "creator": "Conneau et al. · 2022",
+    "language": "ps",
+    "type": "paper",
+    "task": "speech",
+    "license": "",
+    "url": "https://arxiv.org/abs/2205.12446",
+    "notes": [
+      "Read the experimental design behind a multilingual speech benchmark before comparing recognition scores.",
+      "د پایلو تر پرتله کولو مخکې د څو ژبو د وینا د ازموینې تګلاره ولولئ.",
+      "پیش از مقایسهٔ نمره‌ها، روش ارزیابی گفتار چندزبانه را بخوانید."
+    ]
+  },
+  {
+    "id": "a16",
+    "title": "The Belebele Benchmark",
+    "creator": "Bandarkar et al. · 2023",
+    "language": "ps",
+    "type": "paper",
+    "task": "reading",
+    "license": "",
+    "url": "https://arxiv.org/abs/2308.16884",
+    "notes": [
+      "Learn how parallel questions were written and checked across 122 language variants.",
+      "وګورئ چې په ۱۲۲ ژبنیو بڼو کې ورته پوښتنې څنګه لیکل شوې او وکتل شوې.",
+      "ببینید که پرسش‌های موازی در ۱۲۲ گونهٔ زبانی چگونه نوشته و بررسی شدند."
+    ]
+  },
+  {
+    "id": "a17",
+    "title": "FLORES language codes",
+    "creator": "Meta AI",
+    "language": "both",
+    "type": "code",
+    "task": "translation",
+    "license": "",
+    "url": "https://github.com/facebookresearch/flores/blob/main/flores200/README.md",
+    "notes": [
+      "Look up the exact script and language tags before aligning translations. This repository is archived.",
+      "د ژباړو له برابرولو مخکې د ژبې او لیکدود کره کوډونه وګورئ. دا زېرمتون ارشیف شوی دی.",
+      "پیش از هم‌تراز کردن ترجمه‌ها، شناسهٔ دقیق زبان و خط را بیابید. این مخزن آرشیف شده است."
+    ]
+  },
+  {
+    "id": "a18",
+    "title": "Sikaram · CoNLL-U",
+    "creator": "Universal Dependencies",
+    "language": "ps",
+    "type": "code",
+    "task": "grammar",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/UniversalDependencies/UD_Pashto-Sikaram",
+    "notes": [
+      "Download the treebank files and inspect how each sentence is encoded in CoNLL-U.",
+      "د ونو د زېرمتون فایلونه واخلئ او د هرې جملې جوړښت په CoNLL-U کې وګورئ.",
+      "فایل‌های پیکرهٔ نحوی را بگیرید و ساختار هر جمله را در قالب CoNLL-U ببینید."
+    ]
+  }
+]
